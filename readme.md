@@ -3,9 +3,10 @@ WindowsのProエディションではコマンドによってUWFをインスト�
 
 ## インストール
 
-'''cmd
+```cmd
 DISM /Online /Enable-Feature /FeatureName:Client-DeviceLockdown /FeatureName:Client-UnifiedWriteFilter /NoRestart
-'''
+```
+
 その後このリポジトリのクローンのディレクトリをPathに登録する。
 
 ## 使い方
